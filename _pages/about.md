@@ -22,13 +22,11 @@ latest_posts:
 
 I am **Yangming Xiong**, an undergraduate in Artificial Intelligence at the **Gaoling School of Artificial Intelligence, Renmin University of China**. I began my studies in August 2025 and expect to graduate with a B.Eng. in July 2029.
 
-Since July 2026, I have been a **research intern at Tsinghua University's Institute for Interdisciplinary Information Sciences (IIIS)**, advised by **Mengdi Xu**. I also joined **Litchi Lab** as an intern in July 2026.
+Since July 2026, I have been a **research intern at Tsinghua University's Institute for Interdisciplinary Information Sciences (IIIS)**, advised by **Mengdi Xu**. I also joined **[Litchibot](https://litchibot.com/)** as an intern in July 2026.
 
 My research interests are **embodied world models**, **vision-language-action models and robot learning**, and **multimodal agents for long-horizon reasoning, planning, and interaction**.
 
-I am a core team member of the Qiushi Academic Project on semantic-based medical image retrieval, advised by **Assoc. Prof. Wenping Zhang**. I contribute to cardiac image retrieval model design and PyTorch implementation using real-world clinical data. The project has been recommended for the National College Student Innovation Training Program.
-
-My other projects include physics-informed video prediction for ink diffusion in water, a logic formula toolkit and benchmark suite, and a playable Unity fighting game. In the video prediction project advised by **Prof. Suyun Zhao**, our four-member team reduced test MSE by **28.6%** over the TAU-only baseline, achieving **0.9420 SSIM** and **32.11 dB PSNR**. See my [research and projects]({{ '/projects/' | relative_url }}) for details.
+See my [research and projects]({{ '/projects/' | relative_url }}) for details.
 
 ## Selected awards and honors
 
