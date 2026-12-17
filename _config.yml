@@ -6,8 +6,7 @@ title: Yangming Xiong's Homepage # the website title (if blank, full name will b
 first_name: Yangming
 middle_name:
 last_name: Xiong
-contact_note: >
-  The best way to reach me is by email.
+contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Yangming Xiong, Artificial Intelligence undergraduate at Renmin University of China.
   Research interests in embodied world models, robot learning, and multimodal agents.
@@ -84,8 +83,8 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
-search_enabled: true
+footer_fixed: false
+search_enabled: false
 socials_in_search: true
 posts_in_search: true
 bib_search: true
@@ -98,9 +97,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: /assets/img/yangming_homepage.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -206,25 +205,11 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
-  # Hide starter demonstrations until personal content is available.
-  - _pages/blog.md
-  - _pages/books.md
-  - _pages/dropdown.md
-  - _pages/plugins.md
-  - _pages/profiles.md
-  - _pages/publications.md
-  - _pages/teaching.md
-  - _pages/news.md
+  - _pages/cv.md
+  - _pages/projects.md
+  - _pages/repositories.md
+  - _projects/
   - _posts/
-  - _books/
-  - _news/
-  - _teachings/
-  - assets/jupyter/
-  - _projects/5_project.md
-  - _projects/6_project.md
-  - _projects/7_project.md
-  - _projects/8_project.md
-  - _projects/9_project.md
   - al-folio-upgrade-report.md
   - bin/
   - CONTRIBUTING.md
@@ -241,10 +226,8 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
-  - readme_preview/
   - gems/
   - migrations/
   - vendor
@@ -476,7 +459,7 @@ enable_darkmode: true # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
 enable_project_categories: true # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
-enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position
+enable_progressbar: false # enables a horizontal progress bar linked to the vertical scroll position
 enable_video_embedding: false # enables video embedding for bibtex entries. If false, the button opens the video link in a new window.
 
 # -----------------------------------------------------------------------------

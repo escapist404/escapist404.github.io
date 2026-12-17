@@ -1,3 +1,11 @@
-cv_pdf: /assets/pdf/yangming_xiong_cv.pdf
 email: xiongyangming676@ruc.edu.cn
 github_username: escapist404
+x_username: escapist404
+xiaohongshu:
+  logo: /assets/img/xiaohongshu.svg
+  title: Xiaohongshu
+  url: https://www.xiaohongshu.com/user/profile/62d49e08000000000e00e7cc
+zhihu:
+  logo: fa-brands fa-zhihu
+  title: Zhihu
+  url: https://www.zhihu.com/people/lqwql4
